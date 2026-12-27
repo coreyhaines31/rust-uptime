@@ -1,0 +1,19 @@
+[package]
+name = "rust-uptime"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Checks URLs and reports HTTP status, response time, and TLS certificate expiry"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-uptime"
+readme = "README.md"
+keywords = ["uptime", "monitoring", "tls", "certificate", "cli"]
+categories = ["command-line-utilities", "network-programming"]
+
+[dependencies]
+rustls = { version = "0.23", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
+rustls-native-certs = "0.8"
+
+[dev-dependencies]
+rcgen = { version = "0.13", default-features = false, features = ["aws_lc_rs", "pem", "crypto"] }
+serde_json = "1"
