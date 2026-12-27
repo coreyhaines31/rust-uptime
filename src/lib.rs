@@ -3,5 +3,6 @@
 pub mod cert;
 pub mod check;
 pub mod options;
+pub mod report;
 
 pub use options::VERSION;
